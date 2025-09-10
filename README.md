@@ -20,14 +20,9 @@ It includes Jupyter notebooks with step-by-step implementations, datasets, and s
 To run the notebooks, you’ll need:
 
 - Python 3.8+
-- [PyTorch](https://pytorch.org/)  
-- [Transformers (Hugging Face)](https://huggingface.co/docs/transformers)  
-- [Datasets](https://huggingface.co/docs/datasets)  
+- [PyTorch](https://pytorch.org/)   
 - Jupyter Notebook or JupyterLab  
 
-You can install the dependencies with:
-
-```bash
-pip install torch transformers datasets jupyter
+Other notebook-specific dependencies are installed when running the notebooks.
 
 
