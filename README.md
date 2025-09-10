@@ -7,14 +7,11 @@ It includes Jupyter notebooks with step-by-step implementations, datasets, and s
 
 ## Repository Structure
 
-- **README.md**  
-  This file, providing an overview of the repository.
+- **ascii art finetuning**  
+  Notebook demonstrating the fine-tuning of **Llama-3.2-3B** on **ASCII art generation** tasks.
 
-- **ascii_art_finetuning.ipynb**  
-  Notebook demonstrating the fine-tuning of a model on **ASCII art generation** tasks.
-
-- **finetuning-deepseek-r1-distill-qwen-1-5b.ipynb**  
-  Notebook showcasing the fine-tuning of the **DeepSeek-R1-Distill-Qwen-1.5B** model for custom downstream tasks.
+- **finetuning deepseek-r1-distill-qwen-1-5b on function calling**  
+  Notebook showcasing the fine-tuning of **DeepSeek-R1-Distill-Qwen-1.5B** for function calling.
 
 ---
 
